@@ -1,61 +1,33 @@
-<div align="center">
-
-<sub>VOL. 2026 · No. 257 · github.com/vijayana</sub>
-
-# The vijayana Times
-
-<sub><b>BACKEND OR SYSTEMS ENGINEER</b> · ALL THE CODE THAT'S FIT TO SHIP</sub>
-
-</div>
-
----
-
-**19** public repositories, **0** stars, **257** contributions in the last year, a longest streak of **8** days and **0** followers.
-
-<table>
-<tr>
-<td width="44%" valign="top">
-
-### Top stories
-
-<b><a href="https://github.com/vijayana/java-password-generator">java-password-generator</a></b> · ★ 0<br/><sub>A public project on GitHub.</sub><br/><br/>
-<a href="https://github.com/vijayana/java-learning-mop">java-learning-mop</a> · ★ 0<br/><sub>A public project on GitHub.</sub><br/><br/>
-<a href="https://github.com/vijayana/java-contact-book">java-contact-book</a> · ★ 0<br/><sub>A public project on GitHub.</sub><br/><br/>
-<a href="https://github.com/vijayana/java-quiz-game">java-quiz-game</a> · ★ 0<br/><sub>A public project on GitHub.</sub>
-
-</td>
-<td width="28%" valign="top">
-
-### By the numbers
-
-Repositories: <b>19</b><br/>
-Stars: <b>0</b><br/>
-Contributions: <b>257</b><br/>
-Longest streak: <b>8 days</b><br/>
-Followers: <b>0</b>
-
-</td>
-<td width="28%" valign="top">
-
-### Languages
-
-Python · 96%<br/>
-Java · 3%
-
-</td>
-</tr>
-</table>
-
-### Editorial
-
-> vijayana builds software in public on GitHub.
-
-### Activity forecast
-
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=vijayana"><img src="https://www.gitskins.com/api/section/heatmap?username=vijayana&theme=github-dark" alt="vijayana contribution activity" /></a>
+<p>
+  <a href="https://github.com/vijayana">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=vijayana&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F30928700%3Fv%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=vijayana&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F30928700%3Fv%3D4&amp;mode=light" alt="vijayana — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
 </p>
 
----
+<p>
+  <a href="https://github.com/vijayana"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=vijayana&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=vijayana&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@vijayana" height="32"></picture></a>
+  <a href="https://github.com/vijayana/java-password-generator"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=vijayana&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=java-password-generator&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=vijayana&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=java-password-generator&amp;mode=light" alt="java-password-generator" height="32"></picture></a>
+  <a href="https://github.com/vijayana?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=vijayana&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=vijayana&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
+</p>
 
-<div align="center"><sub>CLASSIFIEDS · <a href="https://github.com/vijayana">GitHub</a> · Printed with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=vijayana">GitSkins</a></sub></div>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=vijayana&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=vijayana&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
+
+<p>
+  <a href="https://github.com/vijayana/java-password-generator"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=vijayana&amp;skin=blueprint-cad&amp;i=0&amp;r=java-password-generator&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=vijayana&amp;skin=blueprint-cad&amp;i=0&amp;r=java-password-generator&amp;mode=light" alt="java-password-generator" width="49%"></picture></a>&nbsp;<a href="https://github.com/vijayana/java-learning-mop"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=vijayana&amp;skin=blueprint-cad&amp;i=1&amp;r=java-learning-mop&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=vijayana&amp;skin=blueprint-cad&amp;i=1&amp;r=java-learning-mop&amp;mode=light" alt="java-learning-mop" width="49%"></picture></a>
+</p>
+
+<p>
+  <a href="https://github.com/vijayana/java-contact-book"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=vijayana&amp;skin=blueprint-cad&amp;i=2&amp;r=java-contact-book&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=vijayana&amp;skin=blueprint-cad&amp;i=2&amp;r=java-contact-book&amp;mode=light" alt="java-contact-book" width="49%"></picture></a>&nbsp;<a href="https://github.com/vijayana/java-quiz-game"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=vijayana&amp;skin=blueprint-cad&amp;i=3&amp;r=java-quiz-game&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=vijayana&amp;skin=blueprint-cad&amp;i=3&amp;r=java-quiz-game&amp;mode=light" alt="java-quiz-game" width="49%"></picture></a>
+</p>
+
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=vijayana&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=vijayana&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
+
+<p>
+  <a href="https://github.com/vijayana"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=vijayana&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=vijayana&amp;skin=blueprint-cad&amp;mode=light" alt="vijayana's contribution space shooter" width="100%"></picture></a>
+</p>
+
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=vijayana">GitSkins</a></sub>
